@@ -1,8 +1,8 @@
 # Your Bus Drove Right Past Your Stop - One-Sentence Excuse
 
 [![make.fun](https://make.fun/badge/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64.svg)](https://make.fun/c/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64)
-[![rank](https://make.fun/badge/Fawulana/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64-entry/rank.svg)](https://make.fun/c/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64)
-[![reward](https://make.fun/badge/Fawulana/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64-entry/reward.svg)](https://make.fun/c/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64)
+[![rank](https://make.fun/badge/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64/Fawulana/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64-entry/rank.svg)](https://make.fun/c/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64)
+[![reward](https://make.fun/badge/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64/Fawulana/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64-entry/reward.svg)](https://make.fun/c/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64)
 
 A small Python program for the make.fun bounty
 [Your Bus Drove Right Past Your Stop - One-Sentence Excuse](https://make.fun/c/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64).

@@ -1,13 +1,19 @@
 #!/usr/bin/env python3
-"""Write the bus's one-sentence excuse to the output file."""
+"""Write the bus's one-sentence excuse to the output file.
+
+One-sentence gate: SENTENCE below is exactly one sentence (a single
+terminal period, no abbreviations), so the written file always passes.
+"""
 
 import os
 
-SENTENCE = (
-    "Sorry, I made full eye contact with you waving your travel card at the stop, "
-    "panicked like the twelve-ton introvert I am, and rolled gently past the "
-    "kebab shop pretending to be a passing building."
+# Built from readable fragments; concatenation preserves the exact wording.
+_SENTENCE_PARTS = (
+    "Sorry, I made full eye contact with you waving your travel card at the stop, ",
+    "panicked like the twelve-ton introvert I am, and rolled gently past the ",
+    "kebab shop pretending to be a passing building.",
 )
+SENTENCE = "".join(_SENTENCE_PARTS)
 
 
 def main() -> None:
